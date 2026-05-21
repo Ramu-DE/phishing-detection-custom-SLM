@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+uncompressed_model/
+model.tar.gz
+datasets/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
