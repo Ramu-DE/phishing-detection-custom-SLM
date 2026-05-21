@@ -1,6 +1,6 @@
 # 🔒 Phishing Detection with Sequence Classification
 
-Notebooks from the AWS workshop: **Customizing SLMs for email phishing with Amazon SageMaker AI**.
+**Customizing SLMs for email phishing with Amazon SageMaker AI**.
 
 **Updated for SageMaker Python SDK v3** - Uses modular architecture with `sagemaker-train`, `sagemaker-serve`, and `sagemaker-core`.
 
